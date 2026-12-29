@@ -2,7 +2,7 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 
 const AuthContext = createContext();
 
-export const API_BASE = 'http://localhost:5001/api';
+export const API_BASE = 'https://skillbridge-backend-0exi.onrender.com/api';
 
 const safeParseJson = async (res) => {
   const contentType = res.headers.get('content-type') || '';
